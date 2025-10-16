@@ -1,0 +1,53 @@
+# Root ignores
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*.orig
+
+# Node/React (frontend)
+frontend/node_modules/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/build/
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/package-lock.json
+
+# Python/Backend
+backend/.env
+backend/.env.*
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.venv/
+backend/venv/
+backend/env/
+backend/.coverage
+backend/coverage.xml
+backend/htmlcov/
+backend/.ruff_cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS / misc
+*.bak
+*.retry
+*.coverage
+coverage/
+
+# Redis dump if any at repo root
+dump.rdb
+
+.env
+.env.*
